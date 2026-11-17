@@ -1,0 +1,30 @@
+import Image from "next/image"
+
+export default function Herosection() {
+    return(
+        <section className="min-h-screen bg-[#F0EEEB] noise relative">
+            <div className="w-full min-h-[775px] bg-[#EBEDF0] rounded-b-[100px] border-b-1 border-[#9AA4B3]/50 flex justify-center">
+                <div className="w-[1200px] min-h-[775px] flex justify-center items-center"> 
+
+                    <div className="max-w-[432px] max-h-[366px] flex flex-col justify-center items-center gap-[34px]">
+                        <div className="w-[140] h-[156px] rounded-full">
+                            <Image src="/img/prueba-fondo-foto.webp" width={140} height={156}/>
+                        </div>
+                        <div className="flex flex-col gap-[18px]">
+                            <h1 className="font-bold text-[2.5rem] bg-linear-to-r from-[#282828] from-40%  to-[#141414]/50  bg-clip-text text-transparent">Hola, Soy Erick Carpio</h1>
+                            <div className="flex flex-row justify-center gap-[9px] font-bold">
+                                <span>Software Developer</span>
+                                <span>·</span>
+                                <span>Fronted Developer</span>
+                                <span>·</span>
+                                <span>IT support</span>
+                            </div>
+                        </div>
+                        <a href="#" className="p-[10px] text-[1.5rem] text-[#F0EEEB] bg-[#141414] font-medium relative rounded-[25px]">CONTACTAME</a>
+                    </div>
+                
+                </div>
+            </div>
+        </section>
+    )
+}
