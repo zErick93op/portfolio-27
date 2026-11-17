@@ -1,8 +1,9 @@
 import Image from "next/image"
+import Arrowupderecha from "../../public/iconos/arrowupderecha"
 
 export default function Herosection() {
     return(
-        <section className="min-h-screen bg-[#F0EEEB] noise relative">
+        <section className="min-h-[775px] bg-[#F0EEEB] noise relative">
             <div className="w-full min-h-[775px] bg-[#EBEDF0] rounded-b-[100px] border-b-1 border-[#9AA4B3]/50 flex justify-center">
                 <div className="w-[1200px] min-h-[775px] flex justify-center items-center"> 
 
@@ -20,7 +21,7 @@ export default function Herosection() {
                                 <span>IT support</span>
                             </div>
                         </div>
-                        <a href="#" className="p-[10px] text-[1.5rem] text-[#F0EEEB] bg-[#141414] font-medium relative rounded-[25px]">CONTACTAME</a>
+                        <a href="#" className="p-[10px] text-[1.5rem] text-[#F0EEEB] bg-[#141414] font-medium relative rounded-full inline-flex items-center gap-[10px] h-[51px] ">CONTACTAME<Arrowupderecha/></a>
                     </div>
                 
                 </div>
