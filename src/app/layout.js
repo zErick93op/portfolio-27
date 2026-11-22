@@ -6,8 +6,8 @@ const geist = Geist({
 });
 
 export const metadata = {
-  title: "",
-  description: "",
+  title: "Erick Carpio | Portfafolio",
+  description:"Conoce mi portafolio, las tecnologías que utilizo, los proyectos que he desarrollado y cómo puedes contactarme para colaborar en futuros proyectos.",
 };
 
 export default function RootLayout({ children }) {
