@@ -1,6 +1,6 @@
 export default function Aboutsection(){
     return(
-        <section className="bg-[#F0EEEB] relative noise">
+        <section className="bg-[#F0EEEB] relative noise" id="sobremi">
             <div className="bg-[#EBEDF0] min-h-[531px] rounded-b-[100px] border-b-1 border-[#9AA4B3] flex justify-center items-center">
                 <div className="w-[1200px] mim-h-[314px] flex flex-col gap-[55px]">
                     <div className="flex flex-col gap-[20px]">

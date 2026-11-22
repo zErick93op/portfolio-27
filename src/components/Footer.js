@@ -6,11 +6,11 @@ export default function Footer(){
                     <span className="font-light text-[#141414]">© 2026 Erick</span>
                 </div>
                 <div className="inline-flex items-center gap-[10px] font-light text-[#141414]">
-                    <a href="#">Inicio</a>
+                    <a href="#inicio">Inicio</a>
                     <span>/</span>
-                    <a href="#">Sobre mi</a>
+                    <a href="#sobremi">Sobre mi</a>
                     <span>/</span>
-                    <a href="#">Proyectos</a>
+                    <a href="#proyectos">Proyectos</a>
                 </div>
             </div>
         </footer>

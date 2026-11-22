@@ -3,7 +3,7 @@ import { Mail } from "lucide-react";
 
 export default function Contactsection(){
     return(
-        <section className="w-full bg-[#F0EEEB] min-h-[627px] relative noise">
+        <section className="w-full bg-[#F0EEEB] min-h-[627px] relative noise" id="contacto">
             <div className="w-full bg-[#EBEDF0] rounded-t-[100px] border-t-1 border-[#9AA4B3] flex justify-center items-center min-h-[627px]">
                 <div className="w-[1200px] flex justify-center">
                     <div className="w-[493px] min-h-[472px] flex flex-col items-center justify-center gap-[74px]">
@@ -14,8 +14,8 @@ export default function Contactsection(){
                         </div>
                         <h4 className="font-bold text-[2.5rem] bg-linear-to-r from-[#282828] from-40%  to-[#141414]/50  bg-clip-text text-transparent text-center">Háblame de tu próximo proyecto</h4>
                         <ul className="flex gap-[33px] relative">
-                            <li className="font-medium text-[#F0EEEB] bg-[#141414] px-[30px] py-[20px] rounded-[25px] inline-flex gap-[10px]"><Mail className="text-[#F0EEEB]"/>Email Me</li>
-                            <li className="font-medium text-[#141414] border-1 border-[#141414] px-[30px] py-[20px] rounded-[25px]">WhatsApp</li>
+                            <li className="font-medium text-[#F0EEEB] bg-[#141414] px-[30px] py-[20px] rounded-[25px] inline-flex gap-[10px]"><Mail className="text-[#F0EEEB]"/><a href="mailto:ericklarreacarlos@outlook.com">Email Me</a></li>
+                            <li className="font-medium text-[#141414] border-1 border-[#141414] px-[30px] py-[20px] rounded-[25px]"><a href="https://api.whatsapp.com/send/?phone=51982471341&text&type=phone_number&app_absent=0" target="_blank">WhatsApp</a></li>
                         </ul>
                     </div>
                 </div>

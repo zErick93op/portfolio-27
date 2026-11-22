@@ -3,7 +3,7 @@ import Arrowupderecha from "../../public/iconos/arrowupderecha";
 
 export default function Projectsection(){
     return(
-        <section className="w-full bg-[#F0EEEB] flex justify-center gap-[10px] items-center min-h-[1685px] noise relative">
+        <section className="w-full bg-[#F0EEEB] flex justify-center gap-[10px] items-center min-h-[1685px] noise relative" id="proyectos">
             <div className="w-[1200px] flex flex-col gap-[20px]">
 
                 <div className="inline-flex gap-[3px] items-center relative">
@@ -44,7 +44,7 @@ export default function Projectsection(){
                                 <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium">WordPress</li>
                             </ul>
                             <div className="pt-[10px] w-full border-t-1 border-black/20 flex relative">
-                                <a href="" target="_blank" className="font-medium text-[#F0EEEB] bg-[#141414] rounded-[25px] p-[10px] inline-flex items-center gap-[10px]"> Ver en vivo <Arrowupderecha/> </a>
+                                <a href="https://sitio-web-venaltec.vercel.app/" target="_blank" className="font-medium text-[#F0EEEB] bg-[#141414] rounded-[25px] p-[10px] inline-flex items-center gap-[10px]"> Ver en vivo <Arrowupderecha/> </a>
                             </div>
                         </div>
                     </article>
@@ -63,7 +63,7 @@ export default function Projectsection(){
                                 <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium">Figma</li>
                             </ul>
                             <div className="pt-[10px] w-full border-t-1 border-black/20 flex relative">
-                                <a href="" target="_blank" className="font-medium text-[#F0EEEB] bg-[#141414] rounded-[25px] p-[10px] inline-flex items-center gap-[10px]"> Ver en vivo <Arrowupderecha/> </a>
+                                <a href="https://talknotes-liart.vercel.app/" target="_blank" className="font-medium text-[#F0EEEB] bg-[#141414] rounded-[25px] p-[10px] inline-flex items-center gap-[10px]"> Ver en vivo <Arrowupderecha/> </a>
                             </div>
                         </div>
                     </article>
