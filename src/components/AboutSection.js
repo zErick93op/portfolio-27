@@ -16,18 +16,18 @@ export default function Aboutsection(){
                     <div className="w-full flex justify-center">
                         <div className="flex flex-col w-[648px] gap-[20px]">
                             <ul className="font-medium flex justify-center gap-[41px]">
-                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB]">Git / GitHub</li>
-                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB]">Tailwind CSS</li>
-                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB]">Next.js</li>
-                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB]">JavaScript</li>
+                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB] hover:text-[#F0EEEB] hover:bg-[#141414]">Git / GitHub</li>
+                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB] hover:text-[#F0EEEB] hover:bg-[#141414]">Tailwind CSS</li>
+                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB] hover:text-[#F0EEEB] hover:bg-[#141414]">Next.js</li>
+                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB] hover:text-[#F0EEEB] hover:bg-[#141414]">JavaScript</li>
                             </ul>
                         
                         
                             <ul className="font-medium flex justify-center gap-[41px]">
-                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB]">Python</li>
-                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB]">React</li>
-                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB]">MySQL</li>
-                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB]">UI/UX</li>
+                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB] hover:text-[#F0EEEB] hover:bg-[#141414]">Python</li>
+                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB] hover:text-[#F0EEEB] hover:bg-[#141414]">React</li>
+                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB] hover:text-[#F0EEEB] hover:bg-[#141414]">MySQL</li>
+                                <li className="px-[9px] py-[6px] border-1 border-[#282828] w-fit rounded-[25px] bg-[#F0EEEB] hover:text-[#F0EEEB] hover:bg-[#141414]">UI/UX</li>
                             </ul>
                         </div>
                     </div>

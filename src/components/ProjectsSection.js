@@ -20,12 +20,12 @@ export default function Projectsection(){
                                 Landing page personal de estilo minimalista, diseñada para presentar mi perfil y proyectos mediante una interfaz limpia y moderna. Inspirada en tendencias actuales de diseño, combina una paleta de colores neutros, contrastes sutiles y una distribución visual equilibrada, desarrollada con tecnologías actuales.
                             </p>
                             <ul className="flex gap-[35px] text-[#141414]">
-                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium">Next.js</li>
-                                <li className=" w-[120px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium">TailWind CSS</li>
-                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium">Figma</li>
+                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium hover:text-[#F0EEEB] hover:bg-[#141414]">Next.js</li>
+                                <li className=" w-[120px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium hover:text-[#F0EEEB] hover:bg-[#141414]">TailWind CSS</li>
+                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium hover:text-[#F0EEEB] hover:bg-[#141414]">Figma</li>
                             </ul>
                             <div className="pt-[10px] w-full border-t-1 border-black/20 flex relative">
-                                <a href="" target="_blank" className="font-medium text-[#F0EEEB] bg-[#141414] rounded-[25px] p-[10px] inline-flex items-center gap-[10px]"> Ver en vivo <Arrowupderecha/> </a>
+                                <a href="" target="_blank" className="font-medium text-[#F0EEEB] bg-[#141414] rounded-[25px] p-[10px] inline-flex items-center gap-[10px] hover:text-[#141414] hover:bg-transparent hover:ring-1 hover:ring-[#282828]"> Ver en vivo <Arrowupderecha/> </a>
                             </div>
                         </div>
                     </article>
@@ -38,13 +38,13 @@ export default function Projectsection(){
                                 Desarrolle un sitio web informativo para la empresa Grupo Venaltec empleando una arquitectura hibrida JAMstack y Headless capaz de poder gestionar su informacion tanto de Blog como eBooks consumiendo la api de WP mediante GraphQL
                             </p>
                             <ul className="flex gap-[35px] text-[#141414]">
-                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium">Next.js</li>
-                                <li className=" w-[120px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium">TailWind CSS</li>
-                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium">Figma</li>
-                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium">WordPress</li>
+                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium hover:text-[#F0EEEB] hover:bg-[#141414]">Next.js</li>
+                                <li className=" w-[120px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium hover:text-[#F0EEEB] hover:bg-[#141414]">TailWind CSS</li>
+                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium hover:text-[#F0EEEB] hover:bg-[#141414]">Figma</li>
+                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium hover:text-[#F0EEEB] hover:bg-[#141414]">WordPress</li>
                             </ul>
                             <div className="pt-[10px] w-full border-t-1 border-black/20 flex relative">
-                                <a href="https://sitio-web-venaltec.vercel.app/" target="_blank" className="font-medium text-[#F0EEEB] bg-[#141414] rounded-[25px] p-[10px] inline-flex items-center gap-[10px]"> Ver en vivo <Arrowupderecha/> </a>
+                                <a href="https://sitio-web-venaltec.vercel.app/" target="_blank" className="font-medium text-[#F0EEEB] bg-[#141414] rounded-[25px] p-[10px] inline-flex items-center gap-[10px] hover:text-[#141414] hover:bg-transparent hover:ring-1 hover:ring-[#282828]"> Ver en vivo <Arrowupderecha/> </a>
                             </div>
                         </div>
                     </article>
@@ -57,13 +57,13 @@ export default function Projectsection(){
                                 Réplica visual de la landing page de TalkNotes, desarrollada desde cero con HTML, CSS3 y JavaScript, recreando su estructura, secciones y elementos visuales con un diseño moderno, limpio y adaptable a distintos dispositivos.
                             </p>
                             <ul className="flex gap-[35px] text-[#141414]">
-                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium">HTML</li>
-                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium">CSS3</li>
-                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium">JavaScript</li>
-                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium">Figma</li>
+                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium hover:text-[#F0EEEB] hover:bg-[#141414]">HTML</li>
+                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium hover:text-[#F0EEEB] hover:bg-[#141414]">CSS3</li>
+                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium hover:text-[#F0EEEB] hover:bg-[#141414]">JavaScript</li>
+                                <li className=" w-[109px] text-center text-nowrap px-[9px] py-[6px] bg-[#F0EEEB] border-1 border-[#282828] rounded-[25px] font-medium hover:text-[#F0EEEB] hover:bg-[#141414]">Figma</li>
                             </ul>
                             <div className="pt-[10px] w-full border-t-1 border-black/20 flex relative">
-                                <a href="https://talknotes-liart.vercel.app/" target="_blank" className="font-medium text-[#F0EEEB] bg-[#141414] rounded-[25px] p-[10px] inline-flex items-center gap-[10px]"> Ver en vivo <Arrowupderecha/> </a>
+                                <a href="https://talknotes-liart.vercel.app/" target="_blank" className="font-medium text-[#F0EEEB] bg-[#141414] rounded-[25px] p-[10px] inline-flex items-center gap-[10px] hover:text-[#141414] hover:bg-transparent hover:ring-1 hover:ring-[#282828]"> Ver en vivo <Arrowupderecha/> </a>
                             </div>
                         </div>
                     </article>

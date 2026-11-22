@@ -21,7 +21,7 @@ export default function Herosection() {
                                 <span>IT support</span>
                             </div>
                         </div>
-                        <a href="#contacto" className="p-[10px] text-[1.5rem] text-[#F0EEEB] bg-[#141414] font-medium relative rounded-full inline-flex items-center gap-[10px] h-[51px] ">CONTACTAME<Arrowupderecha/></a>
+                        <a href="#contacto" className="group p-[10px] text-[1.5rem] text-[#F0EEEB] bg-[#141414] font-medium relative rounded-full inline-flex items-center gap-[10px] h-[51px] hover:text-[#141414] hover:bg-transparent hover:border-1 hover:border-[#282828] ">CONTACTAME<Arrowupderecha className="text-[#F0EEEB]  group-hover:text-[#141414]"/></a>
                     </div>
                 
                 </div>

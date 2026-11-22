@@ -14,8 +14,9 @@ export default function Contactsection(){
                         </div>
                         <h4 className="font-bold text-[2.5rem] bg-linear-to-r from-[#282828] from-40%  to-[#141414]/50  bg-clip-text text-transparent text-center">Háblame de tu próximo proyecto</h4>
                         <ul className="flex gap-[33px] relative">
-                            <li className="font-medium text-[#F0EEEB] bg-[#141414] px-[30px] py-[20px] rounded-[25px] inline-flex gap-[10px]"><Mail className="text-[#F0EEEB]"/><a href="mailto:ericklarreacarlos@outlook.com">Email Me</a></li>
-                            <li className="font-medium text-[#141414] border-1 border-[#141414] px-[30px] py-[20px] rounded-[25px]"><a href="https://api.whatsapp.com/send/?phone=51982471341&text&type=phone_number&app_absent=0" target="_blank">WhatsApp</a></li>
+                            <li className="font-medium text-[#F0EEEB] bg-[#141414] px-[30px] py-[20px] rounded-[25px] inline-flex gap-[10px] hover:text-[#141414] hover:bg-transparent hover:ring-1 hover:ring-[#282828] group"><Mail className="text-[#F0EEEB] transition-colors group-hover:text-[#141414]"/><a href="mailto:ericklarreacarlos@outlook.com">Email Me</a></li>
+
+                            <li className="font-medium text-[#141414] border-1 border-[#141414] px-[30px] py-[20px] rounded-[25px] hover:text-[#F0EEEB] hover:bg-[#141414]"><a href="https://api.whatsapp.com/send/?phone=51982471341&text&type=phone_number&app_absent=0" target="_blank ">WhatsApp</a></li>
                         </ul>
                     </div>
                 </div>
