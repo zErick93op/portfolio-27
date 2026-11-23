@@ -9,19 +9,39 @@ import Mysql from "../../public/stacktech/Mysql";
 
 export default function Techstacksection(){
     return(
-        <section className="min-h-[193px] bg-[#EBEDF0] flex relative noise">
-            <div className="bg-[#F0EEEB] w-full rounded-b-[100px] border-b-1 border-[#9AA4B3]  flex justify-center items-center">
-                <div className="w-[1200px] flex justify-center min-h-[70px] border-red-700 items-center">
-                    <ul className="flex justify-between w-full items-center">
-                        <li><Html/></li>
-                        <li><Css/></li>
-                        <li><Js/></li>
-                        <li><Next/></li>
-                        <li><Tailwind/></li>
-                        <li><Astro/></li>
-                        <li><Figma/></li>
-                        <li><Mysql/></li>
-                    </ul>
+        <section className="min-h-[193px] bg-[#EBEDF0] flex noise relative">
+            <div className="bg-[#F0EEEB] w-full rounded-b-[100px] border-b-1 border-[#9AA4B3] flex-col flex justify-center items-center">
+
+
+                <div className="w-[1200px] min-h-[70px] overflow-hidden flex items-center ">
+
+                    <div className="tech-track flex w-max flex-none animate-scroll items-center">
+
+                        <div className="flex min-h-[70px] w-[1200px] flex-none items-center justify-between">
+                            <Html/>
+                            <Css/>
+                            <Js/>
+                            <Next/>
+                            <Tailwind/>
+                            <Astro/>
+                            <Figma/>
+                            <Mysql/>
+                        </div>
+
+                            {/*Aqui Duplicamos el div con sus logos */}
+
+                        <div className="flex min-h-[70px] w-[1200px] flex-none items-center justify-between" aria-hidden="true">
+                            <Html/>
+                            <Css/>
+                            <Js/>
+                            <Next/>
+                            <Tailwind/>
+                            <Astro/>
+                            <Figma/>
+                            <Mysql/>
+                        </div>
+
+                    </div>
                 </div>
             </div>
         </section>
