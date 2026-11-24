@@ -12,7 +12,7 @@
    /* Animación para el scroll infinito (logos carrusel) */
    
   .animate-scroll {
-    animation: scroll 25s  infinite;
+    animation: scroll 25s linear infinite;
     will-change: transform;
   }
 
