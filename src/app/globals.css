@@ -12,7 +12,7 @@
    /* Animación para el scroll infinito (logos carrusel) */
    
   .animate-scroll {
-    animation: scroll 25s linear infinite;
+    animation: scroll 25s  infinite;
     will-change: transform;
   }
 
@@ -27,7 +27,7 @@
     }
 
     to {
-      transform: translate3d(calc(-1200px - var(--tech-gap, 84.285px)), 0, 0);
+      transform: translate3d(calc(-1200px - var(--tech-gap)), 0, 0);
     }
   }
 
