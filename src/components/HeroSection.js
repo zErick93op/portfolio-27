@@ -12,7 +12,7 @@ export default function Herosection() {
                             <Image src="/img/prueba-fondo-foto.webp" width={140} height={156}/>
                         </div>
                         <div className="flex flex-col gap-[18px]">
-                            <h1 className="font-bold text-[2.5rem] bg-linear-to-r from-[#282828] from-40%  to-[#141414]/50  bg-clip-text text-transparent">Hola, Soy Erick Carpio</h1>
+                            <h1 className="font-bold text-[2.5rem] bg-linear-to-r from-[#282828] from-40%  to-[#141414]/50  bg-clip-text text-transparent">Hola, Soy Erick Larrea</h1>
                             <div className="flex flex-row justify-center gap-[9px] font-bold">
                                 <span>Software Developer</span>
                                 <span>·</span>
