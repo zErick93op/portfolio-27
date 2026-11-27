@@ -28,8 +28,8 @@ export default function ProjectsCards({slide, title, text, href,techs}){
                             <div className="flex justify-between items-center">
                                 <h2 className="text-[1.5rem] font-bold text-[#141414]">{title}</h2>
                                 <div className="flex gap-6">
-                                        <ChevronLeft size={24} onClick={prevSlide} stroke="#141414" className="cursor-pointer"/>
-                                        <ChevronRight size={24} onClick={nextSlide} stroke="#141414" className="cursor-pointer"/>
+                                        <ChevronLeft size={24} onClick={prevSlide} stroke="#141414" className="cursor-pointer border-1 border-[#141414] rounded-full"/>
+                                        <ChevronRight size={24} onClick={nextSlide} stroke="#141414" className="cursor-pointer border-1 border-[#141414] rounded-full"/>
                                 </div>
                             </div>
                             <p className="font-light text-[#282828]">{text}</p>
