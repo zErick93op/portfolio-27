@@ -30,13 +30,13 @@ export default function ProjectsCards({slide, title, text, href,techs}){
             <div className="bg-[#EBEDF0] p-[20px] flex flex-col min-h-[339px] justify-between rounded-[24px]">
                 <div className="flex justify-between items-center">
                     <h2 className="text-[1.25rem] md:text-[1.5rem] font-bold text-[#141414]">{title}</h2>
-                    <div className="flex gap-6">
-                            <ChevronLeft size={24} onClick={prevSlide} stroke="#141414" className="cursor-pointer border-1 border-[#141414] rounded-full"/>
-                            <ChevronRight size={24} onClick={nextSlide} stroke="#141414" className="cursor-pointer border-1 border-[#141414] rounded-full"/>
+                    <div className="flex gap-6 group">
+                            <ChevronLeft size={24} onClick={prevSlide} stroke="currentColor" className="cursor-pointer text-[#141414] border-1 border-[#141414] rounded-full hover:bg-[#141414] hover:text-white transition-colors"/>
+                            <ChevronRight size={24} onClick={nextSlide} stroke="currentColor" className="cursor-pointer text-[#141414] border-1 border-[#141414] rounded-full hover:bg-[#141414] hover:text-white transition-colors"/>
                     </div>
                 </div>
                 <p className="font-light text-[#282828] text-[.75rem] md:text-[1rem]">{text}</p>
-                <ul className="flex gap-[10px] md:gap-[35px] text-[#141414] flex-wrap">
+                <ul className="flex gap-x-[10px] md:gap-x-[35px] gap-y-[10px] text-[#141414] flex-wrap">
                     { techs.map((tech) => (
                         <li key={tech.name} className={`border rounded-[25px] py-[6px] px-[9px] text-center text-nowrap bg-[#F0EEEB] text-[.75rem] md:text-[1rem] ${tech.className}`}>{tech.name}</li>
                     ))}
