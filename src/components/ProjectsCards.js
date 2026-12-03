@@ -30,9 +30,13 @@ export default function ProjectsCards({slide, title, text, href,techs}){
             <div className="bg-[#EBEDF0] p-[20px] flex flex-col min-h-[339px] justify-between rounded-[24px]">
                 <div className="flex justify-between items-center">
                     <h2 className="text-[1.25rem] md:text-[1.5rem] font-bold text-[#141414]">{title}</h2>
-                    <div className="flex gap-6 group">
-                            <ChevronLeft size={24} onClick={prevSlide} stroke="currentColor" className="cursor-pointer text-[#141414] border-1 border-[#141414] rounded-full hover:bg-[#141414] hover:text-white transition-colors"/>
-                            <ChevronRight size={24} onClick={nextSlide} stroke="currentColor" className="cursor-pointer text-[#141414] border-1 border-[#141414] rounded-full hover:bg-[#141414] hover:text-white transition-colors"/>
+                    <div className="flex gap-6">
+                            <button onClick={prevSlide}  className="cursor-pointer">
+                                <ChevronLeft size={24} stroke="currentColor" className=" text-[#141414] border-1 border-[#141414] rounded-full hover:bg-[#141414] hover:text-white transition-colors " aria-label="Proyecto anterior"/>
+                            </button>
+                            <button onClick={nextSlide}  className="cursor-pointer">
+                                <ChevronRight size={24} stroke="currentColor" className=" text-[#141414] border-1 border-[#141414] rounded-full hover:bg-[#141414] hover:text-white transition-colors " aria-label="Proyecto siguiente"/>
+                            </button>
                     </div>
                 </div>
                 <p className="font-light text-[#282828] text-[.75rem] md:text-[1rem]">{text}</p>
