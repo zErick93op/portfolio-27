@@ -25,7 +25,7 @@ export default function ProjectsCards({slide, title, text, href,techs}){
         <article className="border-1 border-[#9AA4B3] rounded-[24px] min-w-[356px] md:w-[750px] lg:w-[533px]">
             
             <div className=" h-[271px] relative">
-                <Image src={slide[actualIndex].src} fill sizes="(max-width: 768px) 100vw, 531px" className=" object-cover rounded-t-3xl relative"/>
+                <Image src={slide[actualIndex].src} alt={slide[actualIndex].alt} fill sizes="(max-width: 768px) 100vw, 531px" className=" object-cover rounded-t-3xl relative"/>
             </div>
             <div className="bg-[#EBEDF0] p-[20px] flex flex-col min-h-[339px] justify-between rounded-[24px]">
                 <div className="flex justify-between items-center">

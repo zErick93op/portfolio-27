@@ -13,7 +13,7 @@ export default function Techstacksection(){
             <div className="bg-[#F0EEEB] w-full rounded-b-[100px] border-b-1 border-[#9AA4B3] flex-col flex justify-center items-center">
 
 
-                <div className=" w-[300px] sm:w-[600px] md:w-[1000px] lg:w-[1200px] min-h-[70px] overflow-hidden flex items-center ">
+                <div className=" w-[300px] sm:w-[500px] md:w-[650px] lg:w-[1000px] min-h-[70px] overflow-hidden flex items-center ">
 
                     <div className="tech-track flex w-max flex-none animate-scroll items-center">
 

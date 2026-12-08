@@ -13,7 +13,7 @@ export default function Navbar(){
     }
 
     return (
-        <header className="w-full bg-[#EBEDF0]  flex py-2.5 px-[35px] md:px-[120px] justify-center noise relative" id="inicio">
+        <header className="w-full bg-[#EBEDF0]  flex py-2.5 md:px-[120px] justify-center noise relative" id="inicio">
             <div className=" w-full md:w-[1200px] flex justify-end md:justify-between relative">
                 <div className="hidden md:inline-flex items-center gap-[23px] bg-[#EBEDF0] px-[10px] py-[5px] rounded-[25px]">
                     <span className="font-light text-[#141414]">ericklarreacarlos@outlook.com</span>
@@ -29,11 +29,11 @@ export default function Navbar(){
                     <span>/</span>
                     <a href="#proyectos">Proyectos</a>
                 </div>
-                <button onClick={toggleMenu} type="button" className="block md:hidden">
+                <button onClick={toggleMenu} type="button" className="block md:hidden cursor-pointer">
                     <Menu/>
                 </button>
                     {isOpen && (
-                        <div className="fixed w-[375px] z-50 top-[55px] left-0">
+                        <div className="absolute w-full z-50  top-10 md:hidden">
                             <ul className="text-[1.5rem] font-light text-[#141414]">
                                 <li><a href="#inicio">Inicio</a></li>
                                 <li><a href="#sobremi">Sobre mi</a></li>
@@ -42,7 +42,7 @@ export default function Navbar(){
                             </ul>
                             <div className="flex flex-col px-[10px] gap-[15px]">
                                 <a href="https://github.com/zErick93op" target="_blank" className="text-[#141414] text-[1.5rem] font-medium border-1 border-[#282828] rounded-[25px] text-center bg-[#F0EEEB]">Github</a>
-                                <a href="#" target="_blank" className="text-[#141414] text-[1.5rem] font-medium border-1 border-[#282828] rounded-[25px] text-center bg-[#F0EEEB]">CV</a>
+                                <a href="#" target="_blank" className="text-[#141414] text-[1.5rem] font-medium border-1 border-[#282828] rounded-[25px] text-center bg-[#F0EEEB] ">CV</a>
                             </div>
                         </div>
                     )}
