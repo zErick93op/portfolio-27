@@ -1,6 +1,17 @@
+'use client'
+
 import Menu from "../../public/iconos/menu"
+import { useState } from "react"
+
 
 export default function Navbar(){
+    
+    const [isOpen, setIsOpen] = useState(false)
+
+    const toggleMenu = () => {
+        setIsOpen((prev) => !prev)
+    }
+
     return (
         <header className="w-full bg-[#EBEDF0]  flex py-2.5 px-[35px] md:px-[120px] justify-center noise relative" id="inicio">
             <div className=" w-full md:w-[1200px] flex justify-end md:justify-between relative">
@@ -18,7 +29,23 @@ export default function Navbar(){
                     <span>/</span>
                     <a href="#proyectos">Proyectos</a>
                 </div>
-                <Menu className="block md:hidden"/>
+                <button onClick={toggleMenu} type="button" className="block md:hidden">
+                    <Menu/>
+                </button>
+                    {isOpen && (
+                        <div className="fixed w-[375px] z-50 top-[55px] left-0">
+                            <ul className="text-[1.5rem] font-light text-[#141414]">
+                                <li><a href="#inicio">Inicio</a></li>
+                                <li><a href="#sobremi">Sobre mi</a></li>
+                                <li><a href="#proyectos">Proyectos</a></li>
+                                <li>ericklarreacarlos@outlook.com</li>
+                            </ul>
+                            <div className="flex flex-col px-[10px] gap-[15px]">
+                                <a href="https://github.com/zErick93op" target="_blank" className="text-[#141414] text-[1.5rem] font-medium border-1 border-[#282828] rounded-[25px] text-center bg-[#F0EEEB]">Github</a>
+                                <a href="#" target="_blank" className="text-[#141414] text-[1.5rem] font-medium border-1 border-[#282828] rounded-[25px] text-center bg-[#F0EEEB]">CV</a>
+                            </div>
+                        </div>
+                    )}
             </div>
         </header>
     )
