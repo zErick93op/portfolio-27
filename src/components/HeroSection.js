@@ -8,8 +8,8 @@ export default function Herosection() {
                 <div className="w-[1200px] min-h-[775px] flex justify-center items-center px-[35px]"> 
 
                     <div className="max-w-[432px] max-h-[366px] flex flex-col justify-center items-center gap-[34px]">
-                        <div className="w-[140] h-[156px] rounded-full">
-                            <Image src="/img/prueba-fondo-foto.webp" width={140} height={156}/>
+                        <div className="w-[156px] h-[156px]">
+                            <Image src="/fotoperfil/fotoperfilportfolio.webp" width={156} height={156} className="rounded-full grayscale hover:grayscale-0 w-full h-full object-cover"/>
                         </div>
                         <div className="flex flex-col gap-[18px]">
                             <h1 className="font-bold text-[2rem] md:text-[2.5rem] bg-linear-to-r from-[#282828] from-40%  to-[#141414]/50  bg-clip-text text-transparent text-nowrap">Hola, Soy Erick Larrea</h1>
