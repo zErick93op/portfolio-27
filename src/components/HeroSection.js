@@ -5,7 +5,7 @@ export default function Herosection() {
     return(
         <section className=" h-[675px] md:min-h-[775px] bg-[#F0EEEB] noise relative">
             <div className="w-full h-[675px] md:min-h-[775px] bg-[#EBEDF0] rounded-b-[100px] border-b-1 border-[#9AA4B3]/50 flex justify-center">
-                <div className="w-[1200px] min-h-[775px] flex justify-center items-center px-[35px]"> 
+                <div className="w-[1200px] min-h-[775px] flex justify-center items-center"> 
 
                     <div className="max-w-[432px] max-h-[366px] flex flex-col justify-center items-center gap-[34px]">
                         <div className="w-[156px] h-[156px]">
