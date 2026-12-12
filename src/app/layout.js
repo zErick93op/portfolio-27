@@ -12,7 +12,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${geist.className} scroll-smooth`}>
+    <html lang="es" className={`${geist.className} scroll-smooth motion-reduce:scroll-auto`}>
       <body>{children}</body>
     </html>
   );

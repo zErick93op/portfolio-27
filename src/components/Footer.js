@@ -5,12 +5,12 @@ export default function Footer(){
                 <div className="inline-flex items-center gap-[23px] bg-[#EBEDF0] px-[10px] py-[5px] rounded-[25px]">
                     <span className="font-light text-[#141414] text-[.5rem] md:text-[1rem]">© 2026 Erick</span>
                 </div>
-                <div className="inline-flex items-center gap-[10px] font-light text-[#141414] text-[.5rem] md:text-[1rem]">
-                    <a href="#inicio">Inicio</a>
+                <div className="inline-flex items-center gap-[10px] font-light text-[#141414] text-[.5rem] md:text-[1rem] ">
+                    <a className="hover:text-[#141414]/60" href="#inicio">Inicio</a>
                     <span>/</span>
-                    <a href="#sobremi">Sobre mi</a>
+                    <a className="hover:text-[#141414]/60" href="#sobremi">Sobre mi</a>
                     <span>/</span>
-                    <a href="#proyectos">Proyectos</a>
+                    <a className="hover:text-[#141414]/60" href="#proyectos">Proyectos</a>
                 </div>
             </div>
         </footer>

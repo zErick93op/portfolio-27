@@ -3,7 +3,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import Arrowupderecha from "../../public/iconos/arrowupderecha";
 import Image from "next/image";
 
-export default function ProjectsCards({slide, title, text, href,techs}){
+export default function ProjectsCards({slide, title, text, href,techs, delayClass = ""}){
     
     const [actualIndex, setactualIndex] = useState(0)
 
@@ -22,20 +22,20 @@ export default function ProjectsCards({slide, title, text, href,techs}){
 
 
     return(
-        <article className="border-1 border-[#9AA4B3] rounded-[24px] min-w-[356px] md:w-[750px] lg:w-[533px]">
+        <article className={`border-1 border-[#9AA4B3] rounded-[24px] min-w-[356px] md:w-[750px] lg:w-[533px] noise ${delayClass}`} data-reveal>
             
-            <div className=" h-[271px] relative">
-                <Image src={slide[actualIndex].src} alt={slide[actualIndex].alt} fill sizes="(max-width: 768px) 100vw, 531px" className=" object-cover rounded-t-3xl relative"/>
+            <div className=" h-[271px] relative overflow-hidden rounded-t-[24px]">
+                <Image key={slide[actualIndex].src} src={slide[actualIndex].src} alt={slide[actualIndex].alt} fill sizes="(max-width: 768px) 100vw, 531px" className=" object-cover rounded-t-3xl relative animate-card-fade motion-reduce:animate-none"/>
             </div>
-            <div className="bg-[#EBEDF0] p-[20px] flex flex-col min-h-[339px] justify-between rounded-[24px]">
+            <div className="bg-[#EBEDF0] p-[20px] flex flex-col min-h-[339px] justify-between rounded-b-[24px]">
                 <div className="flex justify-between items-center">
                     <h2 className="text-[1.25rem] md:text-[1.5rem] font-bold text-[#141414]">{title}</h2>
                     <div className="flex gap-6">
-                            <button onClick={prevSlide}  className="cursor-pointer">
-                                <ChevronLeft size={24} stroke="currentColor" className=" text-[#141414] border-1 border-[#141414] rounded-full hover:bg-[#141414] hover:text-white transition-colors " aria-label="Proyecto anterior"/>
+                            <button onClick={prevSlide}  className="cursor-pointer transition-transform duration-150 ease-[ease] active:scale-90 motion-reduce:transition-none">
+                                <ChevronLeft size={24} stroke="currentColor" className=" text-[#141414] border-1 border-[#141414] rounded-full hover:bg-[#141414] hover:text-white transition-colors duration-150 ease-[ease] motion-reduce:transition-none " aria-label="Proyecto anterior"/>
                             </button>
-                            <button onClick={nextSlide}  className="cursor-pointer">
-                                <ChevronRight size={24} stroke="currentColor" className=" text-[#141414] border-1 border-[#141414] rounded-full hover:bg-[#141414] hover:text-white transition-colors " aria-label="Proyecto siguiente"/>
+                            <button onClick={nextSlide}  className="cursor-pointer transition-transform duration-150 ease-[ease] active:scale-90 motion-reduce:transition-none">
+                                <ChevronRight size={24} stroke="currentColor" className=" text-[#141414] border-1 border-[#141414] rounded-full hover:bg-[#141414] hover:text-white transition-colors duration-150 ease-[ease] motion-reduce:transition-none " aria-label="Proyecto siguiente"/>
                             </button>
                     </div>
                 </div>
@@ -46,7 +46,7 @@ export default function ProjectsCards({slide, title, text, href,techs}){
                     ))}
                 </ul>
                 <div className="pt-[10px] w-full border-t-1 border-black/20 flex relative">
-                    <a href={href} target="_blank" className="font-medium text-[#F0EEEB] bg-[#141414] rounded-[25px] p-[10px] inline-flex items-center gap-[10px] hover:text-[#141414] hover:bg-transparent hover:ring-1 hover:ring-[#282828]"> Ver en vivo <Arrowupderecha/> </a>
+                    <a href={href} target="_blank" rel="noopener noreferrer" className="font-medium text-[#F0EEEB] bg-[#141414] rounded-[25px] p-[10px] inline-flex items-center gap-[10px] hover:text-[#141414] hover:bg-transparent hover:ring-1 hover:ring-[#282828] transition duration-150 ease-[ease] active:scale-[0.97] motion-reduce:transition-none"> Ver en vivo <Arrowupderecha/> </a>
                 </div>
             </div>
             </article>
