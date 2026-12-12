@@ -2,7 +2,11 @@
 
 import { useEffect } from "react"
 
-export default function RevealOnScroll() {
+//un solo observer que revela todo [data-reveal] cuando entra en pantalla; deja de observar cada elemento tras revelarlo.
+//solo activa las animaciones de entrada cuando cada elemento aparece al hacer scroll.
+
+
+export default function RevealOnScroll() { 
     useEffect(() => {
         const elements = document.querySelectorAll("[data-reveal]")
 
